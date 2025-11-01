@@ -1,0 +1,4 @@
+# Copy to config.yaml and fill optional keys
+virustotal_api_key: "VT_API_KEY_HERE"
+abuseipdb_api_key: "ABUSEIPDB_API_KEY_HERE"
+report_output_dir: "../reports"

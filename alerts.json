@@ -1,0 +1,14 @@
+[
+  {
+    "source_ip": "8.8.8.8",
+    "destination_ip": "10.0.0.5",
+    "event": "suspicious_login",
+    "severity": "medium"
+  },
+  {
+    "source_ip": "1.2.3.4",
+    "destination_ip": "10.0.0.7",
+    "event": "phishing_click",
+    "severity": "high"
+  }
+]
